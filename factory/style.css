@@ -1,0 +1,57 @@
+* { box-sizing: border-box; margin:0; padding:0; font-family:"Segoe UI",sans-serif; }
+body {
+  background:#e0e5ec;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.factory-ui {
+  width:60vw; height:75vh;
+  display:flex;
+  border-radius:20px;
+  box-shadow:20px 20px 60px #bebebe, -20px -20px 60px #fff;
+  overflow:hidden;
+  background:#e0e5ec;
+}
+.sidebar {
+  width:15%;
+  background:#e0e5ec;
+  display:flex; flex-direction:column; gap:10px;
+  padding:20px;
+  border-right:1px solid #ccc;
+}
+.sidebar button {
+  padding:10px; border:none; border-radius:10px;
+  background:#e0e5ec;
+  box-shadow:inset 4px 4px 6px #d1d9e6, inset -4px -4px 6px #fff;
+  cursor:pointer; transition:0.3s;
+}
+.sidebar button:hover {
+  box-shadow:4px 4px 6px #d1d9e6, -4px -4px 6px #fff;
+}
+.content { flex:1; padding:30px; overflow-y:auto; }
+.page { display:none; }
+.page.active { display:block; }
+
+.stats, .actions, .machines, .skills { margin-top:20px; gap:20px; display:flex; flex-wrap:wrap; }
+.card, .machine-card, .skill-tree {
+  padding:20px; border-radius:20px; background:#e0e5ec;
+  box-shadow:10px 10px 20px #bebebe, -10px -10px 20px #fff;
+  flex:1 1 calc(33% - 40px); text-align:center;
+}
+.actions input {
+  padding:10px; border-radius:10px; border:none; margin-right:10px; width:100px;
+}
+.actions button, .skill-tree button {
+  padding:8px 12px; margin-top:10px;
+  border:none; border-radius:8px;
+  background:#e0e5ec;
+  box-shadow: inset 4px 4px 6px #d1d9e6, inset -4px -4px 6px #fff;
+  cursor:pointer; transition:0.2s;
+}
+.skill-level {
+  margin:8px 0;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.skill-level.locked { opacity:0.5; }

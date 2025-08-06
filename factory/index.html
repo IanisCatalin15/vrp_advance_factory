@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vehicle Factory UI</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="factory-ui">
+    <nav class="sidebar">
+      <button data-page="home">🏠</button>
+      <button data-page="inventory">🧠</button>
+      <button data-page="orders">🛠️</button>
+      <button data-page="transformer">🛠️</button>
+      <button data-page="skills">🛠️</button>
+      <button data-page="vehicles">🛠️</button>
+      <button data-page="machines">🛠️</button>
+      <button data-page="production">🛠️</button>
+      <button data-page="deposit">🛠️</button>   
+      <button data-page="logistic">🛠️</button>
+
+    </nav>
+
+    <main class="content">
+      <!-- HOME -->
+      <section id="home" class="page active">
+        <h2>Factory Revenue</h2>
+        <div class="stats">
+          <div class="card">💰 Revenue: <span id="revenue">$0</span></div>
+          <div class="card">📉 Taxes:   <span id="taxes">$0</span></div>
+        </div>
+        <div class="actions">
+          <input type="number" id="money-amount" placeholder="Amount"/>
+          <button onclick="deposit()">Deposit</button>
+          <button onclick="withdraw()">Withdraw</button>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="page">
+        <h2>Skill Trees</h2>
+        <div id="skills-container" class="skills"></div>
+      </section>
+
+      <!-- MACHINES -->
+      <section id="machines" class="page">
+        <h2>Machines</h2>
+        <div class="machines">
+          <div class="machine-card" data-id="1">Machine 1 <button onclick="unlockMachine(1)">Unlock</button></div>
+          <div class="machine-card" data-id="2">Machine 2 <button onclick="unlockMachine(2)">Unlock</button></div>
+          <div class="machine-card" data-id="3">Machine 3 <button onclick="unlockMachine(3)">Unlock</button></div>
+          <div class="machine-card" data-id="4">Machine 4 <button onclick="unlockMachine(4)">Unlock</button></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
